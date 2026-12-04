@@ -1,0 +1,17 @@
+{
+  "name": "kling-ai-skill",
+  "description": "Kling AI 4.0 and 3.0 video production guide: prompt writing, keyframes, multi-shot, transitions, native audio, Element Library.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Deniz Arsan"
+  },
+  "repository": "https://github.com/denizpan/kling-ai-skill",
+  "license": "MIT",
+  "keywords": [
+    "kling",
+    "video",
+    "ai-video",
+    "prompting",
+    "claude-code"
+  ]
+}
